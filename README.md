@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there, I'm Matthew 👋
 
-<!--
-**Matthew-Turnock/Matthew-Turnock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Loughborough University (First Class, 85%, First Year). Currently looking for a placement for 2026-27. I love learning about new technologies and how they can be used to better everyone's lives. Just starting out on GitHub, looking to improve my programming skills and try something new.
 
-Here are some ideas to get you started:
+### 🧠 Tech I'm Using & Learning
+- Python, Java, C
+- Web: HTML, CSS, JavaScript
+- Databases: SQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Projects
+Check out my pinned repos below — more coming soon!
+
+### 📫 How to reach me:
+-Email: matthewturnock@icloud.com
+-linkedin.com/in/matthew-turnock/
+
