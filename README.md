@@ -1,17 +1,18 @@
-## Hi there, I'm Matthew 👋
+# 💫 About Me:
+I'm a Computer Science student at Loughborough University (First Class, 85%, First Year). Currently looking for a placement for 2026-27. <br>I love learning about new technologies and how they can be used to better everyone's lives. Just starting out on GitHub, looking to improve my programming skills and try something new.
 
-I'm a Computer Science student at Loughborough University (First Class, 85%, First Year). Currently looking for a placement for 2026-27. I love learning about new technologies and how they can be used to better everyone's lives. Just starting out on GitHub, looking to improve my programming skills and try something new.
 
-### 🧠 Tech I'm Using & Learning
-- Python, Java, C
-- Web: HTML, CSS, JavaScript
-- Databases: SQL
-- Git & GitHub
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/matthew-turnock) 
 
-### 🛠️ Projects
-Check out my pinned repos below — more coming soon!
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Matthew-Turnock&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Matthew-Turnock&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Matthew-Turnock&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 📫 How to reach me:
--Email: matthewturnock@icloud.com
--linkedin.com/in/matthew-turnock/
+---
+[![](https://visitcount.itsvg.in/api?id=Matthew-Turnock&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
