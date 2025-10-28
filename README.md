@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I'm a Computer Science student at Loughborough University (First Class, 85%, First Year). Currently looking for a placement for 2026-27. <br>I love learning about new technologies and how they can be used to better everyone's lives. Just starting out on GitHub, looking to improve my programming skills and try something new.
 
 
